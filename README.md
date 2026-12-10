@@ -1,4 +1,4 @@
-# SIDHI GYM TRACKER
+# ASIH GYM TRACKER
 
 Live: **https://sidhi-gym-tracker.vercel.app**  
 Repo: [AISH6617/AISH-GYM-](https://github.com/AISH6617/AISH-GYM-)
@@ -19,7 +19,7 @@ Daily gym + morning run log. Username / password MongoDB me. Token phone pe reht
 - PWA: Add to Home Screen (`manifest.json` + `sw.js`)
 - Profile avatar, join weight, goal kg
 
-## Public information and discoverability\n\n- [About SIDHI GYM](https://sidhi-gym-tracker.vercel.app/about.html)\n- [Features](https://sidhi-gym-tracker.vercel.app/features.html)\n- [How it works](https://sidhi-gym-tracker.vercel.app/how-it-works.html)\n- [FAQ](https://sidhi-gym-tracker.vercel.app/faq.html)\n- [Crawler guidance](public/llms.txt)\n- [Sitemap](https://sidhi-gym-tracker.vercel.app/sitemap.xml)\n\n## Project navigation
+## Public information and discoverability\n\n- [About AISH GYM](https://sidhi-gym-tracker.vercel.app/about.html)\n- [Features](https://sidhi-gym-tracker.vercel.app/features.html)\n- [How it works](https://sidhi-gym-tracker.vercel.app/how-it-works.html)\n- [FAQ](https://sidhi-gym-tracker.vercel.app/faq.html)\n- [Crawler guidance](public/llms.txt)\n- [Sitemap](https://sidhi-gym-tracker.vercel.app/sitemap.xml)\n\n## Project navigation
 
 New contributors / future edits ke liye:
 - [Project file map](docs/PROJECT-STRUCTURE.md) — important files aur unka purpose
