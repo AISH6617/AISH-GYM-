@@ -1,7 +1,7 @@
 # SIDHI GYM TRACKER
 
 Live: **https://sidhi-gym-tracker.vercel.app**  
-Repo: [SIDHIMUSIC/sidhi-gym-tracker](https://github.com/SIDHIMUSIC/sidhi-gym-tracker)
+Repo: [AISH6617/AISH-GYM-](https://github.com/AISH6617/AISH-GYM-)
 
 Daily gym + morning run log. Username / password MongoDB me. Token phone pe rehta hai jab tak Logout na dabao.
 
@@ -35,7 +35,7 @@ Vercel → Project → Settings → Environment Variables:
 | --- | --- |
 | `MONGODB_URI` | Atlas connection string |
 
-Database name in app: `sidhi_gym`  
+Database name in app: `aish-gym`  
 Atlas → Network Access → `0.0.0.0/0`
 
 Optional local `.env`:
